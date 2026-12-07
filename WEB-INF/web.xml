@@ -16,7 +16,7 @@
 
     <context-param>
         <param-name>DB_PASSWORD</param-name>
-        <param-value>system</param-value>
+        <param-value>YOUR_DB_PASSWORD</param-value>
     </context-param>
 
    
